@@ -1,0 +1,39 @@
+{
+  "name": "staylane",
+  "version": "0.1.0",
+  "description": "Keeps an AI coding agent inside the files of its task: a Claude Code hook that blocks edits outside your list, and a git check that finds the rest.",
+  "type": "module",
+  "bin": {
+    "staylane": "bin/staylane.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "hooks",
+    ".claude-plugin",
+    "README.ru.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "claude-code",
+    "claude-code-hook",
+    "ai-agents",
+    "coding-agent",
+    "guardrails",
+    "scope",
+    "git",
+    "code-review",
+    "cli"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cacawaca/staylane.git"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "staylane",
+  "version": "0.1.0",
+  "description": "Blocks file edits outside the files you allowed for the current task.",
+  "license": "MIT",
+  "keywords": [
+    "scope",
+    "guardrails",
+    "hooks",
+    "review"
+  ],
+  "author": {
+    "name": "cacawaca"
+  },
+  "repository": "https://github.com/cacawaca/staylane"
+}

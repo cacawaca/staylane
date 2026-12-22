@@ -1,0 +1,13 @@
+{
+  "description": "Blocks file edits outside the lane set with staylane",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write|NotebookEdit",
+        "hooks": [
+          { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/bin/staylane.js\" hook", "timeout": 10 }
+        ]
+      }
+    ]
+  }
+}

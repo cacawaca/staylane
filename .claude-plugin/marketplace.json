@@ -1,0 +1,14 @@
+{
+  "name": "staylane",
+  "description": "Keep an AI agent inside the files of its task",
+  "owner": {
+    "name": "cacawaca"
+  },
+  "plugins": [
+    {
+      "name": "staylane",
+      "source": "./",
+      "description": "Blocks file edits outside the files you allowed for the current task"
+    }
+  ]
+}
