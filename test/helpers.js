@@ -5,7 +5,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { preToolUse } from '../src/index.js';
 
-export const BIN = fileURLToPath(new URL('../bin/staylane.js', import.meta.url));
+export const BIN = fileURLToPath(new URL('../cli/staylane.js', import.meta.url));
 export const WINDOWS = process.platform === 'win32';
 
 const FILES = ['src/auth/login.ts', 'src/db.ts', 'test/a.test.ts', 'docs/a.md'];

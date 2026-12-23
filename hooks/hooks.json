@@ -5,7 +5,7 @@
       {
         "matcher": "Edit|Write|NotebookEdit",
         "hooks": [
-          { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/bin/staylane.js\" hook", "timeout": 10 }
+          { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/cli/staylane.js\" hook", "timeout": 10 }
         ]
       }
     ]

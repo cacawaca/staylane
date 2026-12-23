@@ -1,14 +1,14 @@
 {
   "name": "staylane",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Keeps an AI coding agent inside the files of its task: a Claude Code hook that blocks edits outside your list, and a git check that finds the rest.",
   "type": "module",
   "bin": {
-    "staylane": "bin/staylane.js"
+    "staylane": "cli/staylane.js"
   },
   "exports": "./src/index.js",
   "files": [
-    "bin",
+    "cli",
     "src",
     "hooks",
     ".claude-plugin",
